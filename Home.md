@@ -6,7 +6,7 @@
 
 * Multi-Agent Collaborative Defense: Instead of one monolithic AI, we deploy specialized agents (Detectors, Defenders, Deception Agents, Orchestrator) that learn to collaborate, providing robust, distributed intelligence.
 
-* Graph-Based Understanding: We model the network as a dynamic graph, using Graph Neural Networks to understand relationships between nodes—detecting subtle attack patterns that traditional methods miss.
+* Graph-Based Understanding: We model the network as a dynamic graph, using Graph Neural Networks to understand relationships between nodes-detecting subtle attack patterns that traditional methods miss.
 
 * Adversarial Learning: Our system trains against AI-generated attacks, including novel threats created by Generative Adversarial Networks, ensuring resilience against zero-day exploits.
 
