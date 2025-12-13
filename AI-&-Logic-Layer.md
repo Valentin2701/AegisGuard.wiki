@@ -23,6 +23,23 @@
 * to_dict(self) - converts the given instance into a dictionary
 * from_dict(self) - creates an instance of the class from a dictionary
 
+#### Network Edge
+
+* id: str
+* source_id: str
+* target_id: str
+* bandwidth: float - Mbps
+* latency: float - ms
+* supported_protocols: list(enum(str)) - the protocols supported between these two nodes
+* current_protocol: str - the protocol used
+* encryption_level: int - based on characteristics
+* is_monitored: bool
+* traffic_volume: float - Mbps used
+* packet_count: int
+* error_rate: float - how often an error emerges in the connection
+* get_security_score(self): float - calculates the security score based on the protocol used and the level of encryption
+* to_dict - converts the instance into a dictionary
+
 ## Traffic generation
 
 ## Attack scenarios
