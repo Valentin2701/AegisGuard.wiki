@@ -40,6 +40,27 @@
 * get_security_score(self): float - calculates the security score based on the protocol used and the level of encryption
 * to_dict - converts the instance into a dictionary
 
+#### Network Graph
+
+* graph - networkx graph
+* nodes
+* edges
+* edge_counter
+* add_node(node) - adds the node to the graph
+* add_edge(edge) - adds the edge to the graph
+* remove_node(node_id) - removes the node with the given id with its edges from the graph
+* get_node(node_id) - gets the node by its id
+* get_edge(source_id, target_id) - gets the edge with the given source and target
+* get_edge_by_id(edge_id)
+* update_edge_attributes(edge_id, **kwargs) - sets the new values of the attributes passed
+* generate_random_node_id
+* generate_random_edge_id
+* create_small_office_network
+* _get_default_node_services(node_type) - returns the default services for the given node type
+* _get_value_score - get the importance of a node based on its characteristics
+* to_dict
+* visualize - creates a simple visualization of the current network instance
+
 ## Traffic generation
 
 ## Attack scenarios
