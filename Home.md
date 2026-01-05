@@ -2,7 +2,7 @@
 
 **Problem**: Current network security solutions operate reactively, require constant human oversight, and struggle against evolving threats. Firewalls use static rules, intrusion detection systems generate false alarms, and responses are manual and slow. The global cybersecurity skills shortage leaves networks vulnerable.
 
-**Innovation**: NetSentinel AI introduces a paradigm shift through three key innovations:
+**Innovation**: AegisGuard introduces a paradigm shift through three key innovations:
 
 * Multi-Agent Collaborative Defense: Instead of one monolithic AI, we deploy specialized agents (Detectors, Defenders, Deception Agents, Orchestrator) that learn to collaborate, providing robust, distributed intelligence.
 
