@@ -1,5 +1,80 @@
 # Simulation engine
 
+## Simulation parameters
+
+### Node types
+
+* Client
+* Server
+* Router
+* Switch
+* Firewall
+* Honeypot
+
+### Operating System
+
+* Windows
+* Linux
+* MacOS
+* IOS
+* Android
+* Custom
+
+### Packet type
+
+* Data
+* Control
+* Management
+* Attack
+* Response
+* Routing
+
+### Packet status
+
+* Created
+* Sent
+* In transit
+* Delivered
+* Dropped
+* Corrupted
+* Queued
+
+### Direction
+
+* Inbound
+* Outbound
+* Internal
+
+### QoS
+
+* Best effort
+* Background
+* Standard
+* Video
+* Voice
+* Critical
+* Network control
+
+### Protocol
+
+* TCP
+* UDP
+* ICMP
+* HTTP
+* HTTPS
+* SSH
+* FTP
+* DNS
+* DHCP
+* ARP
+* BGP
+* OSPF
+* TLS
+* IPSEC
+* SMTP
+* POP3
+* IMAP
+
 ## Network Simulation
 
 ### Classes
