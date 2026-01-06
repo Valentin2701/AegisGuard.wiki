@@ -152,6 +152,46 @@
 
 ## Traffic generation
 
+### Classes
+
+#### Package
+
+* packet_id
+* flow_id - the flow this packet belongs to
+* source_id
+* destination_id
+* source_ip
+* destination_ip
+* source_port
+* destination_port
+* protocol
+* packet_type
+* tcp_flags
+* sequence_number
+* acknowledgement_numer
+* window_size
+* checksum
+* payload
+* payload_size
+* payload_entropy - calculatd automatically
+* direction
+* qos_class
+* dscp - differentiated service code point
+* ecn_marked - Explicit congestion notification
+* timestamp
+* ttl - time to live
+* requires_ack
+* status
+* current_node
+* path_taken
+* latency_accumulated
+* jitter - variation in latency
+* is_encrypted
+* encription_strength - int[0, 100]
+* is_malicious
+* threat_score - float[0, 1]
+* vlan_id - VLAN tagging
+
 ## Attack scenarios
 
 # AI Orchestrator
