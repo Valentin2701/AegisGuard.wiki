@@ -192,6 +192,21 @@
 * threat_score - float[0, 1]
 * vlan_id - VLAN tagging
 
+* _generate_flow_id() - uses ips/ports of the source and destination and the protocol used to determine the uniqueness of the flow
+* _calculate_entropy(data:str) - calculates Shanon entropy
+* create_tcp_connection_syn(source, destination, src_port, dst_port) - creates a SYN packet for establishing TCP connection
+* create_tcp_data_packet(flow_id, seq_num, ack_num, payload, psh:bool) - creates a packet following TCP protocol
+* create_udp_packet(source, destination, src_port, dst_port, payload) - creates a packet following UDP protocol
+* create_icmp_packet(source, destination, icmp_type, code) - creates packet following ICMP protocol
+* create_dns_query(source, destination, query) - Creates a request to the DNS
+* create_attack_packet(source, destination, attack_type, threat_score) - attack_type = Port scan, DDoS, Brute force, Default
+* update_status(new_status, [node_id]) - updates the status of the packet, if node is provided, adds it to the path_taken and makes it current node
+* decrement_ttl() - Decreases the ttl of the package. If it reaches 0 - status:Dropped and return True, otherwise False.
+* get_transit_time(edge_latency) - uses jitter to calculate the time to delivery
+* is_tcp_handshake()
+* is_tcp_fin()
+* is_tcp_rst()
+
 ## Attack scenarios
 
 # AI Orchestrator
