@@ -154,6 +154,24 @@
 
 ### Classes
 
+#### TCPFlags
+
+Properties:
+* syn: bool
+* ack: bool
+* fin: bool
+* rst: bool
+* psh: bool
+* urg: bool
+
+Methods:
+* to_int() - returns the flag in integer representation
+* from_int(flag) - returns the TCPFlag from the integer
+* syn_ack() - returns a SYN-ACK flag to confirm connection
+* syn() - returns a SYN flag to start a connection
+* ack() - returns an ACK flag to establish a connection
+* fin_ack() - returns a FIN-ACK flag to terminate connection
+
 #### Package
 
 * packet_id
