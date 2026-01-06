@@ -1,8 +1,10 @@
 # Simulation engine
 
-## Simulation parameters
+## Simulation configuration
 
-### Node types
+### Enumerations
+
+#### Node types
 
 * Client
 * Server
@@ -11,7 +13,7 @@
 * Firewall
 * Honeypot
 
-### Operating System
+#### Operating System
 
 * Windows
 * Linux
@@ -20,7 +22,7 @@
 * Android
 * Custom
 
-### Packet type
+#### Packet type
 
 * Data
 * Control
@@ -29,7 +31,7 @@
 * Response
 * Routing
 
-### Packet status
+#### Packet status
 
 * Created
 * Sent
@@ -39,13 +41,13 @@
 * Corrupted
 * Queued
 
-### Direction
+#### Direction
 
 * Inbound
 * Outbound
 * Internal
 
-### QoS
+#### QoS
 
 * Best effort
 * Background
@@ -55,7 +57,7 @@
 * Critical
 * Network control
 
-### Protocol
+#### Protocol
 
 * TCP
 * UDP
@@ -74,6 +76,18 @@
 * SMTP
 * POP3
 * IMAP
+
+### Network configuration
+
+- Basic node templates
+- Protocol configuration
+
+#### Topology Presets
+
+* Small office (10/20 nodes)
+* University campus (100+ nodes, mostly clients)
+* data center (50+ nodes, mostly servers)
+* IoT network (mostly clients)
 
 ## Network Simulation
 
