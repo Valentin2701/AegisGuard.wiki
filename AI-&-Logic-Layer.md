@@ -254,7 +254,39 @@ Methods:
 * pattern - Traffic Pattern
 
 ##### Properties
+* tcp_state
+* next_seq
+* next_ack
+* flow_id
+* packets_sent
+* bytes_sent
+* start_time
+* last_activity
+* qos_class
+* dscp
 
+##### Methods
+* _determine_qos_class(pattern) - Uses the pattern to determinethe QoS
+* _determine_dscp() - Uses QoS map to determine the DSCP code
+* get_flow_id() - returns the current flow_id
+
+#### TrafficGenerator
+##### Constructor
+* network - The NetworkGraph
+
+##### Properties
+* packets - list of all packets in the network
+* connections - dictionary {id: Connection}
+* active_flows - A set of all active flows ids
+* flow_counter - the number of flows in the network
+* used_ports - dictionary of type {id: Set(ports:int)}
+* traffic_stats - Object with the stats of the current network. Updated periodically. Used for dashboard
+* protocol_distribution - calculed distribution of protocols (for dashboard)
+* service_ports - a dictionary of type {service: port}
+
+##### Methods
+* _allocate_port(node_id) - Use the standard methodology of allocating a port from a client (returns the port)
+* create_connection(source_id, destination_id, pattern) - uses pattern to determine protocol, allocates port, take the destination port based on service, create a Connection, add traffic to the edge.
 
 ## Attack scenarios
 
