@@ -77,6 +77,21 @@
 * POP3
 * IMAP
 
+#### TrafficPattern
+
+* Web Browsing
+* Video Streaming
+* File transfer
+* Email
+* Database
+* IoT sensor
+* VoIP
+* Video conferencing
+* Backup
+* Gaming
+* Cloud sync
+* API calls
+
 ### Network configuration
 
 - Basic node templates
