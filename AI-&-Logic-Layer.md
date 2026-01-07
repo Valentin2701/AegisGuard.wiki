@@ -225,6 +225,22 @@ Methods:
 * is_tcp_fin()
 * is_tcp_rst()
 
+#### Connection
+
+###### Constructor
+* conn_id
+* source_id
+* destination_id
+* source_ip
+* dest_ip
+* protocol
+* source_port
+* dest_port
+* pattern - Traffic Pattern
+
+##### Properties
+
+
 ## Attack scenarios
 
 # AI Orchestrator
