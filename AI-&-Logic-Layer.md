@@ -91,6 +91,13 @@
 * Gaming
 * Cloud sync
 * API calls
+##### Properties
+* protocol
+* packet_rate_range
+* avg_packet_size
+* qos_class
+* entropy_range
+* description
 
 #### AttackType
 
