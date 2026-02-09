@@ -318,6 +318,65 @@ Holds a basic configuration, to match the use of each QoS throughout the day and
 
 ## Attack scenarios
 
+### Classes
+
+#### Attack
+
+##### Constructor
+* attack_id
+* attack_type
+* source_id
+* target_id
+* intensity
+
+##### Properties
+* start_time
+* is_active
+* detected
+* stopped
+* packets_sent
+* bytes_sent
+* damage_caused
+* detection_time
+
+##### Methods
+* _init_attack_parameters() - sets the attack specific parameters
+* generate_packets(time_delta) - generates attack packets
+* _create_attack_packet() - invokes the corresponding factory method to create the packet off the current type
+* _create_port_scan_packets()
+* _create_ddos_packet()
+* _create_malware_packet()
+* _create_brute_force_packet()
+* _create_sql_injection_packet()
+* _create_generic_attack_packet()
+* _update_attack_state() - runs the attack and calculates the damage it made
+* stop() - stops the attack
+* to_dict() - returns the attack in dictionary format
+
+#### AttackGenerator
+
+##### Constructor
+* network: NetworkGraph
+
+##### Properties
+* attacks
+* attack_counter
+* attack_probabilities
+* stats
+
+##### Methods
+* generate_random_attack(intensity) - chooses the attack type and generates specific attack
+* generate_specific_attack(attack_type, intensity) - chooses a source and destination and creates an Attack
+* _select_attack_source(nodes, attack_type) - chooses a compromised node. If none found, then chooses a vulnerable one
+* _select_attack_target(nodes, attack_type) - For each attack chooses from the potential targets
+* update(time_delta) - runs all attacks. Has a chance to run a random attack
+* stop_attack(attack_id) - stops a specific attack
+* stop_all_attacks() - stops all attacks
+* get_active_attacks()
+* get_detected_attacks()
+* get_stats()
+* clear()
+
 # AI Orchestrator
 
 ## Agent coordination
