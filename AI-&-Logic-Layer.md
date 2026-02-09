@@ -377,6 +377,25 @@ Holds a basic configuration, to match the use of each QoS throughout the day and
 * get_stats()
 * clear()
 
+### AttackConfig
+
+#### Properties
+* ATTACK_SEVERITY
+* ATTACK_PROBABILITIES
+* ATTACK_CHARACTERISTICS
+* ATTACK_PATTERNS
+* DEFENSE_EFFECCTIVENESS
+
+#### Class methods
+* get_attack_config(attack_type) - returns the characteristics of the attack type
+* get_attack_severity(attack_type) - returns the severity of the attack
+* get_attack_probability(attack_type) - returns the probability of the attack occuring
+* get_random_attack_type() - chooses an attack randomly based on probability
+* get_attack_pattern(pattern_name) - returns predefined attack pattern
+* get_defense_effectiveness(attack_type, defense_type)
+* generate_attack_intensity(attack_type) - returns the intensity based on the severity
+* get_recommended_defenses(attack_type) - returns the defense with most effectiveness for the current attack type
+
 # AI Orchestrator
 
 ## Agent coordination
