@@ -287,6 +287,12 @@ Methods:
 ##### Methods
 * _allocate_port(node_id) - Use the standard methodology of allocating a port from a client (returns the port)
 * create_connection(source_id, destination_id, pattern) - uses pattern to determine protocol, allocates port, take the destination port based on service, create a Connection, add traffic to the edge.
+* _generate_tcp_packets(Connection, time_delta) - Generates a TCP packet that should follow, based on the connection (SYN if connection closed, SYN/ACK if connection SYN SENT, data packet if ESTABLISHED, sends a TCP data packet, 1% of time sends FIN packet)
+* _generate_udp_packet(Connection, time_delta) - Generates a UDP packet
+* generate_packets(time_delta) - Generates packets for all active connections
+* _cleanup_old_connections(max_idle_seconds) - clears all connections that stay idle for too long
+* get_traffic_stats() - returns the stats of the traffic
+* clear() - clears all traffic data
 
 ## Attack scenarios
 
