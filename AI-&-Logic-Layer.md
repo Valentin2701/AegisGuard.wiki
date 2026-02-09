@@ -92,6 +92,25 @@
 * Cloud sync
 * API calls
 
+#### AttackType
+
+* Port scan
+* DDoS
+* Malware Spread
+* ARP Spoofing
+* SQL_Injection
+* Brute Force
+* XSS
+* CSRF
+* Zero Day
+
+#### AttackServerity
+
+* LOW
+* MEDIUM
+* HIGH
+* CRITICAL
+
 ### Network configuration
 
 - Basic node templates
