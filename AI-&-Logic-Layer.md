@@ -294,6 +294,9 @@ Methods:
 * get_traffic_stats() - returns the stats of the traffic
 * clear() - clears all traffic data
 
+### Traffic generator config
+Holds a basic configuration, to match the use of each QoS throughout the day and the basic characteristics for each QoS class
+
 ## Attack scenarios
 
 # AI Orchestrator
